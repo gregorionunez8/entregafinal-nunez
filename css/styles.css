@@ -1,0 +1,6 @@
+.navbar-brand span { color: #0dcaf0; font-weight: 800; }
+.card { transition: transform 0.3s ease; border: none; }
+.card:hover { transform: translateY(-10px); }
+.card-img-top { padding: 10px; border-radius: 20px; }
+#carrito-count { font-size: 0.7rem; vertical-align: top; }
+.btn-dark { background-color: #1a1a1a; }

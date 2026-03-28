@@ -1,0 +1,6 @@
+[
+    { "id": 1, "nombre": "MacBook Air M2", "precio": 1200000, "categoria": "Laptops", "img": "https://placehold.co/300x200?text=MacBook" },
+    { "id": 2, "nombre": "iPhone 15 Pro", "precio": 950000, "categoria": "Celulares", "img": "https://placehold.co/300x200?text=iPhone" },
+    { "id": 3, "nombre": "Sony WH-1000XM5", "precio": 350000, "categoria": "Audio", "img": "https://placehold.co/300x200?text=Sony+Audio" },
+    { "id": 4, "nombre": "Monitor LG 27' 4K", "precio": 420000, "categoria": "Monitores", "img": "https://placehold.co/300x200?text=LG+Monitor" }
+]
